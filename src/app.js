@@ -30,6 +30,10 @@ app.use(express.json());
 app.use(requestId);
 
 app.use('/v1/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument));
+app.get('/v1/api-json', (req, res) => {
+  res.setHeader('Content-Type', 'application/json');
+  res.send(swaggerDocument);
+});
 
 // Routes
 app.use('/v1/auth', authRoutes);
