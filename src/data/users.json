@@ -1,0 +1,24 @@
+[
+  {
+    "id": "u_123",
+    "username": "parent@kims.com",
+    "password": "password",
+    "name": "Bpk. Hermawan",
+    "phone": "+62 812-3456-7890",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Hermawan",
+    "deviceId": "ios-xxxxx",
+    "students": [
+      {
+        "id": "s_001",
+        "name": "Rizky Pratama",
+        "grade": "XII-9",
+        "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rizky",
+        "nis": "219302",
+        "waliKelas": "Drs. Hendra Wijaya"
+      }
+    ],
+    "accessToken": "jwt_access_8a8b90c0-7443-41dd-b2f2-6e59442c382c",
+    "refreshToken": "jwt_refresh_72e1e8df-6e25-4ea1-aeef-0ff0f74a5bfa",
+    "tokenExpiresAt": 1771271379
+  }
+]

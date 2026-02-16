@@ -1,0 +1,4 @@
+[
+    { "id": "ev_1", "title": "Ujian Tengah Semester", "date": "2026-02-21", "type": "exam" },
+    { "id": "ev_2", "title": "Libur Maulid", "date": "2026-02-26", "type": "holiday" }
+]

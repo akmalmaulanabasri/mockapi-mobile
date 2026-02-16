@@ -1,0 +1,14 @@
+[
+  {
+    "paymentId": "pay_38e7203b-605a-41ea-80ce-7041018f57ba",
+    "amount": 850000,
+    "method": "VA_BCA",
+    "virtualAccount": "1234567890123",
+    "expiresAt": "2026-02-17T18:06:03.501Z",
+    "status": "failed",
+    "billIds": [
+      "b1"
+    ],
+    "createdAt": "2026-02-16T18:06:03.502Z"
+  }
+]

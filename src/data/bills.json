@@ -1,0 +1,20 @@
+[
+  {
+    "id": "b1",
+    "studentId": "s_001",
+    "title": "SPP Bulan Oktober",
+    "amount": 850000,
+    "dueDate": "2026-10-10",
+    "status": "unpaid",
+    "description": "Pembayaran SPP bulan Oktober 2026"
+  },
+  {
+    "id": "b2",
+    "studentId": "s_001",
+    "title": "Uang Gedung",
+    "amount": 2000000,
+    "dueDate": "2026-08-10",
+    "status": "paid",
+    "description": "Cicilan uang gedung ke-2"
+  }
+]

@@ -1,0 +1,10 @@
+[
+    {
+        "studentId": "s_001",
+        "id": "r_2025_ganjil",
+        "term": "2025/2026 - Ganjil",
+        "publishedAt": "2026-01-15",
+        "grades": [ { "subject": "Matematika", "score": 89, "predicate": "A" } ],
+        "notes": "Tetap pertahankan prestasi akademikmu."
+    }
+]

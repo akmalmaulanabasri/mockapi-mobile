@@ -1,0 +1,17 @@
+[
+  {
+    "studentId": "s_001",
+    "day": "Monday",
+    "lessons": [
+      { "title": "Matematika", "time": "07:00 - 08:30", "location": "R. 102", "isBreak": false },
+      { "title": "Istirahat", "time": "08:30 - 08:50", "isBreak": true, "breakLabel": "ISTIRAHAT" }
+    ]
+  },
+  {
+    "studentId": "s_001",
+    "day": "Tuesday",
+    "lessons": [
+        { "title": "Fisika", "time": "07:00 - 08:30", "location": "Lab Fisika", "isBreak": false }
+    ]
+  }
+]

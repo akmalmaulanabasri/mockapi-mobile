@@ -1,0 +1,12 @@
+[
+  {
+    "id": "s_001",
+    "name": "Rizky Pratama",
+    "achievements": [
+      { "id": "a1", "title": "Olimpiade Matematika", "subtitle": "Juara 2 • Kota (2023)" }
+    ],
+    "activities": [
+      { "id": "act1", "title": "Pramuka Inti", "role": "Anggota", "period": "2022 - Sekarang", "isActive": true }
+    ]
+  }
+]
